@@ -1,26 +1,26 @@
 # SmartMotionAndLight
 
-Bluetooth ile kontrol edilebilen Arduino tabanlı akıllı hareket ve ışık sistemi.
+Bluetooth-controlled smart motion and lighting system based on Arduino.
 
-![Proje Görüntüsü](project.jpg)
+![Project Image](project.jpg)
 
-## Proje Hakkında
+## About
 
-Bu proje, HM-10 Bluetooth modülü üzerinden mobil cihazlarla iletişim kurarak LED ve servo motor kontrolü sağlayan bir Arduino uygulamasıdır. 16x2 LCD ekran üzerinden mevcut mod ve değerler anlık olarak görüntülenir.
+This project is an Arduino application that provides LED and servo motor control by communicating with mobile devices via the HM-10 Bluetooth module. Current mode and values are displayed in real-time on a 16x2 LCD screen.
 
-## Donanım Bileşenleri
+## Hardware Components
 
 - Arduino UNO
-- HM-10 Bluetooth Modülü
+- HM-10 Bluetooth Module
 - Servo Motor
 - LED
-- 16x2 LCD Ekran
-- Breadboard ve Jumper Kablolar
+- 16x2 LCD Display
+- Breadboard and Jumper Wires
 
-## Pin Bağlantıları
+## Pin Connections
 
-| Bileşen | Pin |
-|---------|-----|
+| Component | Pin |
+|-----------|-----|
 | HM-10 RX | 2 |
 | HM-10 TX | 3 |
 | LCD RS | 8 |
@@ -29,46 +29,46 @@ Bu proje, HM-10 Bluetooth modülü üzerinden mobil cihazlarla iletişim kurarak
 | LED | 10 |
 | Servo Motor | 11 |
 
-## Özellikler
+## Features
 
-### LED Modları
+### LED Modes
 
-| Mod | Açıklama |
-|-----|----------|
-| 0 | Kapalı |
-| 1 | Normal (sabit parlaklık) |
-| 2 | Yanıp Sönme (Blink) |
-| 3 | Nefes Alma (Breathe) |
-| 4 | Strobe (rastgele yanıp sönme) |
+| Mode | Description |
+|------|-------------|
+| 0 | Off |
+| 1 | Normal (constant brightness) |
+| 2 | Blink |
+| 3 | Breathe |
+| 4 | Strobe (random blinking) |
 
-### Motor Modları
+### Motor Modes
 
-| Mod | Açıklama |
-|-----|----------|
-| 5 | Sağa Dönüş |
-| 6 | Sola Dönüş |
-| 7 | Durdur |
+| Mode | Description |
+|------|-------------|
+| 5 | Turn Right |
+| 6 | Turn Left |
+| 7 | Stop |
 
-## Bluetooth Protokolü
+## Bluetooth Protocol
 
-Cihaz, 2 byte'lık komutlar alır:
-- **1. Byte:** Mod (0-7)
-- **2. Byte:** Değer (0-255) - LED parlaklığı veya motor hızı
+The device receives 2-byte commands:
+- **1st Byte:** Mode (0-7)
+- **2nd Byte:** Value (0-255) - LED brightness or motor speed
 
-## Kullanılan Kütüphaneler
+## Libraries Used
 
-- `ServoTimer2.h` - Servo motor kontrolü
-- `SoftwareSerial.h` - Bluetooth seri haberleşme
-- `LiquidCrystal.h` - LCD ekran kontrolü
+- `ServoTimer2.h` - Servo motor control
+- `SoftwareSerial.h` - Bluetooth serial communication
+- `LiquidCrystal.h` - LCD display control
 
-## Kurulum
+## Installation
 
-1. Arduino IDE'yi açın
-2. Gerekli kütüphaneleri yükleyin
-3. `Content.ino` dosyasını Arduino'ya yükleyin
-4. Donanım bağlantılarını yapın
-5. Bluetooth üzerinden bağlanarak kontrol edin
+1. Open Arduino IDE
+2. Install the required libraries
+3. Upload `Content.ino` to Arduino
+4. Make the hardware connections
+5. Connect via Bluetooth and control
 
-## Lisans
+## License
 
-Bu proje eğitim amaçlı geliştirilmiştir.
+This project was developed for educational purposes.
